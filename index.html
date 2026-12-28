@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<!--
+89 Roofing LLC, East Wenatchee WA. Spec demo by Foresight Productions.
+Idea: the business is a number, so the page is two numbers. The one on the truck, then the one you call, and the second is roofed right over the first.
+Motion verb: lap. Everything is laid bottom row first and each row laps the one under it.
+Signature moment: 89 fills the screen, cut into a roof. One swipe and a new roof flies in, shingle by shingle, bottom row first, until the phone number fills the screen instead.
+Material: flat color shingles with one hard shadow. No photographs, because none were found.
+Fonts: Bowlby One for the numbers, Karla for everything a customer reads.
+Color: slate plum and snow, with one pear for the things you press.
+ plum oklch(25% .05 325)  plum2 oklch(33% .055 325)  plum3 oklch(42% .06 325)  snow oklch(95.5% .008 325)  snow2 oklch(89% .014 325)  pear oklch(89% .15 108)
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>89 Roofing LLC | Roofing in East Wenatchee WA | (509) 741-0386</title>
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta name="description" content="89 Roofing LLC, East Wenatchee, Washington. Work out roughly how big your roof is, then call (509) 741-0386.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#2a1c2b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="89 Roofing LLC">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://foresight-productions.github.io/fp-demo-89roofing/">
+<meta property="og:title" content="89 Roofing LLC | East Wenatchee, Washington">
+<meta property="og:description" content="Your trusted roofing partner. (509) 741-0386">
+<meta property="og:image" content="https://foresight-productions.github.io/fp-demo-89roofing/assets/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The number 89 cut into rows of plum colored shingles">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="89 Roofing LLC | East Wenatchee, Washington">
+<meta name="twitter:description" content="Your trusted roofing partner. (509) 741-0386">
+<meta name="twitter:image" content="https://foresight-productions.github.io/fp-demo-89roofing/assets/og.jpg">
+<link rel="preload" href="assets/bowlby.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RoofingContractor","name":"89 Roofing LLC","telephone":"+1-509-741-0386","slogan":"Your trusted roofing partner","address":{"@type":"PostalAddress","addressLocality":"East Wenatchee","addressRegion":"WA","addressCountry":"US"}}</script>
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('cine')</script>
+<style>
+@font-face{font-family:Bowlby;src:url(assets/bowlby.woff2) format('woff2');font-display:swap}
+@font-face{font-family:BowFall;src:local('Arial Black'),local('Arial-Black');size-adjust:104%}
+@font-face{font-family:Karla;src:url(assets/karla.woff2) format('woff2');font-weight:400 800;font-display:swap}
+:root{--plum:oklch(25% .05 325);--plum2:oklch(33% .055 325);--plum3:oklch(42% .06 325);--snow:oklch(95.5% .008 325);--snow2:oklch(89% .014 325);--pear:oklch(89% .15 108);--g:clamp(16px,4.6vw,76px);--big:Bowlby,BowFall,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:60px}
+body{font:500 18px/1.5 Karla,system-ui,sans-serif;color:var(--plum);background:var(--snow);overflow-x:clip}
+::selection{background:var(--pear);color:var(--plum)}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+h1,h2{font:400 1em/1 var(--big);text-wrap:balance}
+button,input,textarea{font:inherit;color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 24px;border:0;border-radius:4px;background:var(--pear);color:var(--plum);font-weight:800;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s;box-shadow:0 5px 0 oklch(62% .11 108)}
+.act .btn{white-space:nowrap}.btn:hover{transform:translateY(2px);box-shadow:0 3px 0 oklch(62% .11 108)}.btn:active{transform:translateY(5px);box-shadow:0 0 0 oklch(62% .11 108)}
+.skip{position:fixed;left:12px;top:-80px;z-index:99;background:var(--pear);padding:12px 18px}.skip:focus{top:12px}
+
+#nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:6px var(--g);color:var(--snow);background:var(--plum)}
+.brand{display:flex;align-items:center;min-height:48px;text-decoration:none;font:400 23px/1 var(--big);position:relative;z-index:2}
+.nav-links{display:flex;align-items:center;gap:30px}
+.nav-links a{white-space:nowrap;text-decoration:none;font-weight:700;min-height:48px;display:flex;align-items:center}
+.nav-links a:hover{text-decoration:underline}
+.nav-links .tel{font-weight:900;color:var(--pear)}
+.nav-toggle{display:none}#nav :focus-visible,.top :focus-visible,.end :focus-visible{outline-color:var(--pear)}
+@media(max-width:768px){
+ .nav-toggle{display:grid;place-content:center;gap:7px;width:48px;height:48px;margin-right:-10px;background:none;border:0;cursor:pointer;position:relative;z-index:2}
+ .nav-toggle i{display:block;width:26px;height:4px;border-radius:3px;background:currentColor;transition:transform .25s}
+ #nav.open .nav-toggle i:first-child{transform:translateY(5.5px) rotate(45deg)}#nav.open .nav-toggle i:last-child{transform:translateY(-5.5px) rotate(-45deg)}
+ .nav-links{position:fixed;inset:0;flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;padding:90px var(--g) 60px;background:var(--plum);visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}
+ #nav.open .nav-links{visibility:visible;opacity:1}
+ .nav-links a{font:400 36px/1.1 var(--big);min-height:62px}
+}
+
+/* the two numbers */
+.top{position:relative;background:var(--plum2)}
+.a,.b{padding:60px var(--g) 0;overflow:clip}
+.a{position:relative;min-height:100svh;color:var(--snow);background:repeating-linear-gradient(0deg,var(--plum2) 0 33px,var(--plum) 33px 36px)}
+.b{position:relative;min-height:100svh;color:var(--plum2);background:repeating-linear-gradient(0deg,var(--snow) 0 33px,var(--snow2) 33px 36px)}
+.c{display:block;width:max-content;line-height:.742;transform-origin:0 0;transform:scaleY(var(--y,1));margin-bottom:calc(.742em*(var(--y,1) - 1))}
+h1,.b h2 a,.n2{display:grid;justify-items:start}
+h1{font-size:66.5vw}h1 .n{--y:1.7;margin-top:44px;margin-left:-.02em}
+h1 .r{font-size:20.4vw;--y:1.18;margin-top:.24em}
+.low{padding:24px 0 24px}
+.low p{font-size:18px;line-height:1.4;font-weight:700;max-width:25em;text-wrap:pretty}
+.act{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin-top:14px}.act .t{font-weight:800;min-height:48px;display:flex;align-items:center}
+.b h2 a{text-decoration:none;width:max-content;max-width:100%}
+.b .c{--y:1.42}.n1{font-size:43.4vw;margin-top:34px}.n2 .c{margin-top:.12em}.x1{font-size:42.6vw}.x2{font-size:32.8vw}.hy{display:none}
+.cap{font-weight:800;font-size:21px;line-height:1.3;margin-top:26px;width:max-content;padding:12px 18px 13px;background:var(--pear);color:var(--plum);border-radius:4px;box-shadow:0 5px 0 oklch(62% .11 108)}
+@media(max-width:699px) and (max-height:760px){h1 .n{--y:1.3}.b .c{--y:1.1}}
+@media(min-width:700px){
+ h1{font-size:min(63vw,93svh)}h1 .n{--y:1;margin-top:7svh}
+ .a{display:flex;flex-direction:column}h1 .r{position:absolute;left:var(--g);bottom:calc(3.6svh + .1em);font-size:min(6.2vw,10svh);--y:1;margin:0}
+ .low{margin:auto 0 0 min(32vw,52svh);display:flex;gap:16px 34px;align-items:center;justify-content:space-between;padding:0 0 3.6svh}.act{margin:0;flex-wrap:nowrap}.act .t{white-space:nowrap}
+ .b h2 a{max-width:none}.b .c{--y:1.75}.n1,.x1,.x2,.b .hy{font-size:min(16.6vw,27svh)}.n1{margin-top:7svh}.n2{display:flex;margin-top:4svh}.n2 .c{margin-top:0}.hy{display:block}
+ .cap{position:absolute;left:min(43vw,68svh);top:calc(60px + 5.6svh);font-size:clamp(24px,2.7vw,42px);line-height:1.15;margin:0}
+}
+@media(min-width:700px) and (max-aspect-ratio:1/1){h1 .n{--y:1.35}h1 .r{position:static;font-size:19.6vw;margin-top:.24em}.a{display:block}.low{margin:0;padding:30px 0}.b .c{--y:2.5}}
+.cine #top{height:330svh}
+.cine .scene{position:sticky;top:0;height:100svh;overflow:clip}
+.cine .a,.cine .b{position:absolute;inset:0;min-height:0}
+.cine .b{visibility:hidden;z-index:2}
+.home{pointer-events:none}.cine .home,.home canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1}.home canvas{opacity:0;transition:opacity .3s}.home canvas.on{opacity:1}
+.cine.gl .a{background:none;z-index:2;pointer-events:none}.cine.gl .low{pointer-events:auto}.cine.gl h1,.cine.gl .b h2{color:transparent}.cine.gl .b{background:none}
+
+/* roof size */
+.size{padding:clamp(54px,7vw,110px) var(--g);display:grid;gap:30px clamp(30px,6vw,100px)}
+h2.h{font-size:clamp(34px,4.7vw,72px);line-height:1.04}
+.size p{max-width:32em;text-wrap:pretty}
+.ctl{display:grid;gap:18px;margin-top:22px}
+.ctl label{display:grid;grid-template-columns:1fr auto;font-weight:800}.ctl b{font-weight:800}
+.ctl input{grid-column:1/-1;-webkit-appearance:none;appearance:none;width:100%;height:48px;background:none;cursor:pointer;margin:0}
+.ctl input::-webkit-slider-runnable-track{height:14px;background:var(--plum2);border-radius:3px}.ctl input::-moz-range-track{height:14px;background:var(--plum2);border-radius:3px}
+.ctl input::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:44px;margin-top:-15px;background:var(--pear);border:3px solid var(--plum);border-radius:4px}.ctl input::-moz-range-thumb{width:26px;height:38px;background:var(--pear);border:3px solid var(--plum);border-radius:4px}
+html:not(.js) :is(.ctl,.slope,.size>div+div){display:none}
+.sq{display:flex;flex-wrap:wrap-reverse;align-content:flex-start;min-height:calc(var(--k)*3.4);--k:clamp(30px,9.4vw,52px);padding-top:6px}
+.sq i{flex:0 0 10%;height:calc(var(--k)*1.25);margin-top:calc(var(--k)*-.25);background:var(--t,var(--plum2));border-inline:1px solid var(--plum);box-shadow:0 4px 0 oklch(25% .05 325/.55);position:relative}
+.sq i.on{animation:lay .34s cubic-bezier(.2,.8,.3,1)}@keyframes lay{from{transform:translateY(-70px) rotate(-14deg) scale(1.5);opacity:0}}
+.ans{font:400 clamp(40px,5.6vw,86px)/1 var(--big);margin-top:18px}
+.ans+p{margin:12px 0 20px}
+.slope{display:block;width:100%;max-width:320px;height:auto;margin-top:4px}
+@media(min-width:900px){.size{grid-template-columns:1fr 1.1fr;align-items:end}.sq{--k:clamp(36px,3.9vw,58px);height:calc(var(--k)*8.4)}}
+
+.end{background:var(--plum);color:var(--snow);padding:clamp(56px,7vw,110px) var(--g);display:grid;gap:30px clamp(30px,7vw,120px)}
+.num{display:inline-flex;align-items:center;min-height:64px;font:400 clamp(33px,4.5vw,70px)/1 var(--big);color:var(--pear);text-decoration:none;white-space:nowrap;margin-top:14px}.num:hover{text-decoration:underline;text-decoration-thickness:4px}
+form{display:grid;gap:16px}form label{font-weight:800;display:grid;gap:5px}
+form input,form textarea{width:100%;border:0;border-radius:4px;background:var(--snow);color:var(--plum);padding:12px 14px;min-height:52px;resize:vertical}
+.why{border:0;padding:0;min-width:0;display:flex;flex-wrap:wrap;gap:8px}.why legend{font-weight:800;padding:0;margin-bottom:7px}
+.why label{position:relative;display:block;cursor:pointer}.why input{position:absolute;inset:0;width:100%;height:100%;opacity:0;min-height:0;margin:0;cursor:pointer}
+.why span{display:flex;align-items:center;min-height:48px;padding:8px 15px;border:2px solid var(--snow2);border-radius:4px}.why input:checked+span{background:var(--pear);border-color:var(--pear);color:var(--plum)}.why input:focus-visible+span{outline:3px solid var(--pear);outline-offset:3px}
+.note{font-weight:800}.note:empty{display:none}
+@media(min-width:900px){.end{grid-template-columns:1fr 1fr}}
+.foot{background:var(--plum);color:var(--snow);border-top:1px solid var(--plum3);padding:18px var(--g);display:flex;flex-wrap:wrap;gap:4px 30px;justify-content:space-between;align-items:center;font-size:16px}.foot a{min-height:44px;display:inline-flex;align-items:center}
+.bar{display:none}
+@media(max-width:768px){
+ .bar{position:fixed;inset:auto 0 0;z-index:40;display:grid;grid-template-columns:1.2fr 1fr;transition:transform .3s,visibility .3s;padding-bottom:env(safe-area-inset-bottom);background:var(--plum);border-top:1px solid var(--plum3)}
+ .bar.off{transform:translateY(110%);visibility:hidden}
+ .bar a{min-height:56px;display:grid;place-items:center;text-decoration:none;font-weight:800;font-size:17px;color:var(--snow)}.bar a:first-child{background:var(--pear);color:var(--plum)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#size">Skip to roof size</a>
+<nav id="nav" aria-label="Main">
+<a class="brand" href="#top">89 Roofing</a>
+<div class="nav-links" id="links"><a href="#size">Roof size</a><a href="#ask">Get a price</a><a class="tel" href="tel:+15097410386">(509) 741-0386</a></div>
+<button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i></i><i></i></button>
+</nav>
+<main>
+<section class="top" id="top" aria-label="89 Roofing"><div class="scene">
+<div class="home"></div>
+<div class="a">
+<h1><span class="c n">89</span> <span class="c r">Roofing</span></h1>
+<div class="low"><p>Your trusted roofing partner in East Wenatchee, Washington.</p><div class="act"><a class="btn" href="#size">How big is my roof?</a><a class="t" href="tel:+15097410386">(509) 741-0386</a></div></div>
+</div>
+<div class="b"><h2><a href="tel:+15097410386" aria-label="Call (509) 741-0386"><span class="c n1">509</span> <span class="n2"><span class="c x1">741</span><span class="c hy">-</span><span class="c x2">0386</span></span></a></h2><p class="cap">89 is the name.<br>This is the number.</p></div>
+</div></section>
+
+<section class="size" id="size" aria-labelledby="sh">
+<div><h2 class="h" id="sh">How big is your roof?</h2><p style="margin-top:14px">Roofs are priced by the square, and one square is 100 square feet. Measure the house from eave to eave and slide.</p>
+<div class="ctl"><label>House length<b id="ol">50 ft</b><input id="L" type="range" min="20" max="90" step="1" value="50"></label><label>House width<b id="ow">30 ft</b><input id="Wd" type="range" min="16" max="60" step="1" value="30"></label><label>Steepness<b id="op">rises 6 inches per foot</b><input id="P" type="range" min="1" max="12" step="1" value="6"></label></div>
+<svg class="slope" viewBox="0 0 320 170" aria-hidden="true"><path id="sl" d="M10 160L160 85L310 160Z" fill="var(--plum2)"/></svg></div>
+<div><div class="sq" id="sq" aria-hidden="true"></div><p class="ans" id="ans" role="status">17 squares</p><p id="sub">About 1,677 square feet of roof. Porches, dormers and waste add to it, so treat this as a first guess.</p><a class="btn" href="#ask" id="use">Put this in my request</a></div>
+</section>
+
+<section class="end" id="ask" aria-labelledby="eh">
+<div><h2 class="h" id="eh">You know the name.<br>Here is the number.</h2><a class="num" href="tel:+15097410386">(509) 741-0386</a><p>89 Roofing LLC, East Wenatchee, Washington</p></div>
+<form id="form" novalidate><label>Name<input name="name" autocomplete="name"></label><label>Phone<input name="phone" type="tel" autocomplete="tel"></label><fieldset class="why"><legend>What is going on up there?</legend><label><input type="radio" name="why" value="leak"><span>It leaks</span></label><label><input type="radio" name="why" value="old"><span>It is old</span></label><label><input type="radio" name="why" value="new"><span>New building</span></label><label><input type="radio" name="why" value="unsure"><span>Not sure</span></label></fieldset><label>Anything else<textarea name="msg" rows="3"></textarea></label><button class="btn" type="submit">Ask for a price</button><p class="note" role="status"></p></form>
+</section>
+</main>
+<div class="bar off"><a href="tel:+15097410386">Call (509) 741-0386</a><a href="#ask">Get a price</a></div>
+<footer class="foot"><span>89 Roofing LLC, East Wenatchee, WA</span><a href="#top">Lay it again</a></footer>
+<script defer src="assets/lib/gsap.min.js"></script><script defer src="assets/lib/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+var d=document,W=window,R=d.documentElement,$=function(s,r){return(r||d).querySelector(s)},$$=function(s,r){return[].slice.call((r||d).querySelectorAll(s))};R.classList.add('js');
+var n=$('#nav'),t=$('.nav-toggle');
+function menu(o){n.classList.toggle('open',o);t.setAttribute('aria-expanded',o);t.setAttribute('aria-label',o?'Close menu':'Open menu');d.body.style.overflow=o?'hidden':''}
+t.addEventListener('click',function(){menu(!n.classList.contains('open'))});$$('.nav-links a').forEach(function(a){a.addEventListener('click',function(){menu(false)})});
+d.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){menu(false);t.focus()}});addEventListener('resize',function(){if(innerWidth>768&&n.classList.contains('open'))menu(false)});
+$('#form').addEventListener('submit',function(e){e.preventDefault();$('.note').textContent='This is a preview, so the form is not connected yet. Call (509) 741-0386.'});
+var cb=$('.bar'),gt=$('#ask');function chrome(){cb.classList.toggle('off',scrollY<innerHeight*.5||gt.getBoundingClientRect().top<innerHeight*.7)}addEventListener('scroll',chrome,{passive:true});chrome();
+
+/* roof size: footprint times the slope factor, true for a gable or hip roof with one pitch */
+var ta=$('textarea'),TN=['oklch(33% .055 325)','oklch(37% .06 325)','oklch(30% .05 325)','oklch(41% .06 325)'],msg='';
+function roof(){var l=+$('#L').value,w=+$('#Wd').value,p=+$('#P').value,a=l*w*Math.sqrt(1+p*p/144),n=Math.ceil(a/100);
+ $('#ol').textContent=l+' ft';$('#ow').textContent=w+' ft';$('#op').textContent='rises '+p+(p===1?' inch':' inches')+' per foot';$('#ans').textContent=n+' squares';$('#sub').textContent='About '+Math.round(a).toLocaleString('en-US')+' square feet of roof. Porches, dormers and waste add to it, so treat this as a first guess.';
+ $('#sl').setAttribute('d','M10 160L160 '+(160-150*p/12)+'L310 160Z');msg='My roof is about '+n+' squares ('+l+' by '+w+' ft, '+p+' in 12 slope). ';
+ var q=$('#sq'),h=q.children.length,i;for(i=h;i>n;i--)q.lastChild.remove();for(i=h;i<n;i++){var e=d.createElement('i');e.style.setProperty('--t',TN[(i*7+(i/10|0)*3)%4]);if(h){e.className='on';e.style.animationDelay=Math.min(i-h,20)*18+'ms';e.style.animationFillMode='backwards'}q.append(e)}
+ if(ta.value&&ta._own)ta.value=msg}
+$$('.ctl input').forEach(function(i){i.addEventListener('input',roof)});roof();
+$('#use').addEventListener('click',function(){if(!ta.value||ta._own){ta.value=msg;ta._own=1}});ta.addEventListener('input',function(){ta._own=0});
+
+if(!R.classList.contains('cine'))return;
+d.addEventListener('DOMContentLoaded',function(){
+if(!W.gsap||!W.ScrollTrigger){R.classList.remove('cine');return}
+gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true});
+var st={s:0},G=null;
+
+var VS=`#version 300 es
+layout(location=0) in vec4 A;layout(location=1) in vec4 S;layout(location=2) in vec3 K;
+uniform vec2 X,Z,L;uniform float P;out vec2 v,hm;flat out vec2 hs,so;flat out float tn,ly,lf,sc;
+void main(){float e=K.x<.5?1.:clamp((P-A.w)/A.z,0.,1.);float m=1.-pow(1.-e,2.6),l=1.-m;ly=K.x;
+ hs=Z*.5;hs.x=K.z*.5-.7;hs.y+=K.y;sc=1.+l*2.1;float an=(S.x-.5)*2.6*l;
+ vec2 p=A.xy+vec2((S.y-.4)*X.x*.55,-X.y*(.3+.35*S.z))*l;
+ float ca=cos(an),sa=sin(an);vec2 off=L*(1.+l*26.);so=vec2(off.x*ca+off.y*sa,-off.x*sa+off.y*ca)/sc;
+ vec2 c=vec2(gl_VertexID&1,gl_VertexID>>1)*2.-1.;vec2 pad=max(c*so,0.)+4.+l*20.;v=c*(hs+pad);hm=A.xy+v;
+ vec2 q=v*sc;q=vec2(q.x*ca-q.y*sa,q.x*sa+q.y*ca);p+=q;tn=S.w;lf=l;
+ if(e<=0.)p=vec2(-9999.);vec2 g=p/X*2.-1.;gl_Position=vec4(g.x,-g.y,0.,1.);}`;
+var FS=`#version 300 es
+precision highp float;in vec2 v,hm;flat in vec2 hs,so;flat in float tn,ly,lf,sc;uniform vec2 X;uniform sampler2D ta,tb;uniform vec3 ga[4],ia[4],gb[4],ib[4];out vec4 o;
+float bx(vec2 p,vec2 b){vec2 q=abs(p)-b;return length(max(q,0.))+min(max(q.x,q.y),0.);}
+void main(){float a=bx(v,hs),w=max(fwidth(v.x),.001),in1=1.-smoothstep(-w,0.,a);
+ float sh=(1.-smoothstep(-.6-lf*16.,.6+lf*16.,bx(v-so,hs)))*mix(.62,.3,lf);
+ int i=int(tn*3.999);vec2 u=hm/X;float k=ly<.5?textureLod(ta,u,0.).a:textureLod(tb,u,0.).a;
+ vec3 c=ly<.5?mix(ga[i],ia[i],k):mix(gb[i],ib[i],k);
+ o=vec4(c*in1+vec3(.085,.04,.09)*sh*(1.-in1),in1+sh*(1.-in1));}`;
+
+function start(done){
+ var cv=d.createElement('canvas'),home=$('.home');cv.setAttribute('aria-hidden','true');var g=cv.getContext('webgl2',{alpha:false,antialias:false,powerPreference:'low-power'});if(!g)return;
+ var A=g.createProgram();[[g.VERTEX_SHADER,VS],[g.FRAGMENT_SHADER,FS]].forEach(function(q){var s=g.createShader(q[0]);g.shaderSource(s,q[1]);g.compileShader(s);g.attachShader(A,s)});g.linkProgram(A);var px=g.getExtension('KHR_parallel_shader_compile');
+ (function poll(n){if(px&&n<90&&!g.getProgramParameter(A,px.COMPLETION_STATUS_KHR))return setTimeout(poll,40,n+1);if(g.getProgramParameter(A,g.LINK_STATUS))done(rig())})(0);
+ function rig(){
+ var U={},nu=g.getProgramParameter(A,g.ACTIVE_UNIFORMS);for(var i=0;i<nu;i++){var k=g.getActiveUniform(A,i).name.replace('[0]','');U[k]=g.getUniformLocation(A,k)}
+ var cx=d.createElement('canvas').getContext('2d',{willReadFrequently:true});function col(L,C,H){cx.fillStyle='oklch('+L+'% '+C+' '+H+')';cx.fillRect(0,0,1,1);var q=cx.getImageData(0,0,1,1).data;return[q[0]/255,q[1]/255,q[2]/255]}
+ function set(C,l){return new Float32Array([].concat.apply([],l.map(function(q){return col(q,C,325)})))}
+ var pal={ga:set(.055,[30,33,36,40]),ia:set(.008,[93,95,96.5,98]),gb:set(.01,[90,93,95,97]),ib:set(.075,[27,30,34,39])};
+ var X=0,V=0,dp=1,run=0,last=0,T=0,idle=0,dead=false,ready=false,on=true,N=0,TX=[null,null],Z=[1,1],va=g.createVertexArray(),bf=g.createBuffer(),sun=.5,sx=.5,odd=0;
+ home.append(cv);
+ function ink(sel,n){var B0=home.getBoundingClientRect(),c=d.createElement('canvas');c.width=cv.width;c.height=cv.height;var x=c.getContext('2d');$$(sel).forEach(function(e){var r=e.getBoundingClientRect(),h=e.offsetHeight;if(!h)return;var sy=r.height/h,fs=parseFloat(getComputedStyle(e).fontSize);x.setTransform(dp,0,0,dp*sy,(r.left-B0.left)*dp,(r.top-B0.top)*dp);x.font=fs+'px Bowlby';x.fillText(e.textContent,0,fs*.699)});
+  if(TX[n])g.deleteTexture(TX[n]);TX[n]=g.createTexture();g.activeTexture(g.TEXTURE0+n);g.bindTexture(g.TEXTURE_2D,TX[n]);g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,c);[[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]].forEach(function(q){g.texParameteri(g.TEXTURE_2D,q[0],q[1])})}
+ function build(){ink('h1 .c',0);ink('.b .c',1);var w=X>=700?Math.max(54,X/26):35,ex=w*1.2,rows=Math.ceil(V/ex)+1,sd=7,o=[];function rnd(){sd=(sd*16807)%2147483647;return sd/2147483647}Z=[w,ex*1.6];
+  for(var l=0;l<2;l++)for(var r=0;r<rows;r++)for(var x0=-rnd()*w;x0<X;){var ww=w*(.6+rnd()*.85),j=rnd()*ex*.075;o.push(x0+ww/2,V-r*ex+5-Z[1]/2,.24,((r+Math.max(0,x0)/X*.85)/rows)*.75,rnd(),rnd(),rnd(),rnd(),l,j,ww);x0+=ww}
+  N=o.length/11;g.bindVertexArray(va);g.bindBuffer(g.ARRAY_BUFFER,bf);g.bufferData(g.ARRAY_BUFFER,new Float32Array(o),g.STATIC_DRAW);[[0,4,0],[1,4,16],[2,3,32]].forEach(function(q){g.enableVertexAttribArray(q[0]);g.vertexAttribPointer(q[0],q[1],g.FLOAT,false,44,q[2]);g.vertexAttribDivisor(q[0],1)})}
+ function size(){X=home.clientWidth;V=home.clientHeight;dp=Math.min(W.devicePixelRatio||1,X>820?1.6:2);var w=Math.round(X*dp),h=Math.round(V*dp);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}if(ready)build();wake()}
+ function frame(ts){run=0;if(dead||!ready)return;var dt=Math.min(.05,(ts-last)/1000||.016);last=ts;idle+=dt;T+=dt;sx+=(sun-sx)*Math.min(1,dt*5);var rise=Math.min(1,T/1.1);rise=1-Math.pow(1-rise,3);
+  g.viewport(0,0,cv.width,cv.height);g.clearColor(.12,.07,.12,1);g.clear(g.COLOR_BUFFER_BIT);g.enable(g.BLEND);g.blendFunc(g.ONE,g.ONE_MINUS_SRC_ALPHA);g.useProgram(A);g.bindVertexArray(va);
+  g.uniform2f(U.X,X,V);g.uniform2f(U.Z,Z[0],Z[1]);g.uniform2f(U.L,(.5-sx)*Z[0]*.24*rise+(1-rise)*Z[0]*.4,Z[0]*(.075+(1-rise)*.16));g.uniform1f(U.P,st.s);g.uniform1i(U.ta,0);g.uniform1i(U.tb,1);for(var k in pal)g.uniform3fv(U[k],pal[k]);g.drawArraysInstanced(g.TRIANGLE_STRIP,0,4,N);
+  if(!cv.classList.contains('on')){cv.classList.add('on');R.classList.add('gl')}if(on&&!d.hidden&&(idle<.4||rise<1||Math.abs(sun-sx)>.002))ask()}
+ function ask(){if(!run&&!dead&&on)run=requestAnimationFrame(frame)}
+ function wake(){idle=0;ask()}
+ new IntersectionObserver(function(e){on=e[0].isIntersecting;if(on)wake()}).observe($('.scene'));
+ $('.scene').addEventListener('pointermove',function(e){sun=e.clientX/X;wake()},{passive:true});
+ var rz;addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(function(){if(home.clientWidth!==X||Math.abs(home.clientHeight-V)>2)size()},120)});
+ d.addEventListener('visibilitychange',function(){if(!d.hidden)ask()});
+ cv.addEventListener('webglcontextlost',function(){dead=true;G=null;cv.remove();R.classList.remove('gl');draw()});
+ return{wake:wake,ready:function(){return d.fonts.load('40px Bowlby').then(function(){ready=true;$('.b').style.opacity='';size()})}}}}
+
+/* without the shader the two numbers simply cross over */
+function draw(){if(G)return G.wake();if(R.classList.contains('gl'))return;$('.b').style.opacity=Math.max(0,Math.min(1,(st.s-.4)*4))}
+gsap.timeline({defaults:{ease:'none'},onUpdate:draw,scrollTrigger:{trigger:'#top',start:'top top',end:'bottom bottom',scrub:.45,invalidateOnRefresh:true}})
+ .to('.low',{autoAlpha:0,duration:.07},.03).to(st,{s:1,duration:.78},.04).set('.b',{visibility:'visible'},.3).fromTo('.cap',{autoAlpha:0},{autoAlpha:1,duration:.07},.8).to({},{duration:.1},.9);
+if(d.fonts&&d.fonts.ready)d.fonts.ready.then(function(){ScrollTrigger.refresh()});
+function boot(){start(function(o){if(!o)return;G=o;o.ready().then(draw).catch(function(){G=null})})}
+if(d.readyState==='complete')setTimeout(boot,60);else addEventListener('load',function(){setTimeout(boot,60)});
+$$('.low a').forEach(function(a){a.addEventListener('focus',function(){if(scrollY>innerHeight*.15&&a.matches(':focus-visible'))scrollTo({top:0,behavior:'instant'})})});
+});
+})();
+</script>
+</body>
+</html>
